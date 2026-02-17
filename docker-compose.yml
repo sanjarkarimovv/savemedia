@@ -1,0 +1,21 @@
+services:
+  cobalt-api:
+    image: ghcr.io/imputnet/cobalt:10
+    container_name: cobalt-api
+    restart: unless-stopped
+    ports:
+      - "9000:9000"
+    environment:
+      API_URL: "http://localhost:9000"
+      API_PORT: 9000
+      CORS_WILDCARD: 0
+      CORS_URL: "http://localhost:3000"
+      DURATION_LIMIT: 10800
+      COOKIE_PATH: "/cookies.json"
+    volumes:
+      - ./cookies.json:/cookies.json:ro
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://localhost:9000"]
+      interval: 30s
+      timeout: 10s
+      retries: 3

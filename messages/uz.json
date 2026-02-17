@@ -1,0 +1,281 @@
+{
+  "metadata": {
+    "title": "SaveMedia — Ijtimoiy tarmoqlardan video yuklab olish",
+    "description": "Instagram, YouTube, TikTok, Twitter va Pinterest dan video, rasm va audio yuklab oling. Tez, bepul va xavfsiz."
+  },
+  "navbar": {
+    "home": "Bosh sahifa",
+    "instagram": "Instagram",
+    "youtube": "YouTube",
+    "tiktok": "TikTok",
+    "twitter": "Twitter",
+    "pinterest": "Pinterest",
+    "donate": "Qo'llab-quvvatlash",
+    "about": "Biz haqimizda"
+  },
+  "hero": {
+    "title": "Ijtimoiy tarmoqlardan video yuklab oling",
+    "subtitle": "Instagram, YouTube, TikTok, Twitter va Pinterest dan bepul yuklab oling",
+    "placeholder": "Havola ni bu yerga joylashtiring...",
+    "button": "Yuklab olish",
+    "paste": "Joylashtirish"
+  },
+  "howItWorks": {
+    "title": "Qanday ishlaydi?",
+    "step1": {
+      "title": "Havolani nusxalang",
+      "description": "Ijtimoiy tarmoqdan video yoki rasm havolasini nusxalang"
+    },
+    "step2": {
+      "title": "Joylashtiring",
+      "description": "Havolani qidiruv maydoniga joylashtiring"
+    },
+    "step3": {
+      "title": "Yuklab oling",
+      "description": "Kerakli formatni tanlang va yuklab oling"
+    }
+  },
+  "platforms": {
+    "title": "Qo'llab-quvvatlanadigan platformalar",
+    "instagram": {
+      "title": "Instagram Downloader",
+      "description": "Reels, Stories, Posts va Carousel yuklang"
+    },
+    "youtube": {
+      "title": "YouTube Downloader",
+      "description": "Video (360p-4K) va audio (MP3) yuklang"
+    },
+    "tiktok": {
+      "title": "TikTok Downloader",
+      "description": "Watermark siz video va audio yuklang"
+    },
+    "twitter": {
+      "title": "Twitter Downloader",
+      "description": "Video, GIF va rasmlar yuklang"
+    },
+    "pinterest": {
+      "title": "Pinterest Downloader",
+      "description": "Rasm va video pinlarni yuklang"
+    }
+  },
+  "result": {
+    "title": "Natija",
+    "download": "Yuklab olish",
+    "downloading": "Yuklanmoqda...",
+    "format": "Format",
+    "quality": "Sifat",
+    "size": "Hajm",
+    "duration": "Davomiylik",
+    "video": "Video",
+    "audio": "Audio",
+    "noResults": "Natija topilmadi"
+  },
+  "faq": {
+    "title": "Ko'p so'raladigan savollar",
+    "q1": {
+      "question": "SaveMedia bepulmi?",
+      "answer": "Ha, SaveMedia butunlay bepul. Siz ixtiyoriy ravishda bizni qo'llab-quvvatlashingiz mumkin."
+    },
+    "q2": {
+      "question": "Qaysi platformalar qo'llab-quvvatlanadi?",
+      "answer": "Instagram, YouTube, TikTok, Twitter/X va Pinterest qo'llab-quvvatlanadi."
+    },
+    "q3": {
+      "question": "Yuklab olish xavfsizmi?",
+      "answer": "Ha, biz hech qanday shaxsiy ma'lumotlaringizni saqlamaymiz. Barcha yuklanmalar to'g'ridan-to'g'ri manba serveridan amalga oshiriladi."
+    },
+    "q4": {
+      "question": "Mobil telefondan ishlatsa bo'ladimi?",
+      "answer": "Ha, SaveMedia barcha qurilmalarda ishlaydi — telefon, planshet va kompyuter."
+    }
+  },
+  "errors": {
+    "invalidUrl": "Iltimos, to'g'ri URL kiriting",
+    "unsupportedPlatform": "Bu platforma qo'llab-quvvatlanmaydi",
+    "notFound": "Bu video mavjud emas yoki o'chirilgan",
+    "rateLimited": "Juda ko'p so'rov. Biroz kutib, qayta urinib ko'ring",
+    "serverError": "Xatolik yuz berdi. Qayta urinib ko'ring",
+    "networkError": "Internet aloqasi yo'q"
+  },
+  "footer": {
+    "description": "Ijtimoiy tarmoqlardan bepul video yuklab olish xizmati",
+    "links": "Foydali havolalar",
+    "legal": "Huquqiy",
+    "privacy": "Maxfiylik siyosati",
+    "terms": "Foydalanish shartlari",
+    "about": "Biz haqimizda",
+    "contact": "Aloqa",
+    "copyright": "© {year} SaveMedia. Barcha huquqlar himoyalangan."
+  },
+  "donate": {
+    "title": "Bizni qo'llab-quvvatlang",
+    "subtitle": "SaveMedia bepul xizmat. Server xarajatlarini qoplashga yordam bering.",
+    "monthlyGoal": "Oylik maqsad",
+    "serverCosts": "Server xarajatlari",
+    "thankYou": "Rahmat!",
+    "cta": "Kofe harid qiling ☕",
+    "popup": {
+      "title": "SaveMedia foydali bo'ldimi?",
+      "message": "Agar bu vosita sizga vaqt tejagan bo'lsa, bizni qo'llab-quvvatlang!",
+      "button": "Qo'llab-quvvatlash",
+      "later": "Keyinroq"
+    }
+  },
+  "common": {
+    "loading": "Yuklanmoqda...",
+    "retry": "Qayta urinish",
+    "close": "Yopish",
+    "copy": "Nusxalash",
+    "share": "Ulashish",
+    "back": "Orqaga"
+  },
+  "platformPages": {
+    "faqTitle": "Ko'p so'raladigan savollar",
+    "instagram": {
+      "title": "Instagram Video Yuklab Olish",
+      "subtitle": "Instagram Reels, Stories, rasm va karusel postlarni HD sifatda yuklab oling. Tez, bepul va ro'yxatdan o'tishsiz.",
+      "features": {
+        "f1": "Instagram Reels ni HD sifatda yuklab olish",
+        "f2": "Instagram Stories ni yo'qolishidan oldin saqlash",
+        "f3": "Rasm va karusel postlarni barcha rasmlari bilan yuklab olish",
+        "f4": "Instagram hisobiga kirish talab qilinmaydi",
+        "f5": "IGTV videolarni asl sifatda saqlash"
+      },
+      "faq": {
+        "q1": {
+          "question": "Instagram Reels ni qanday yuklab olaman?",
+          "answer": "Instagram Reels havolasini \"Ulashish\" tugmasi orqali nusxalang, yuqoridagi maydonchaga joylashtiring va \"Yuklab olish\" tugmasini bosing. Reels HD sifatda saqlanadi."
+        },
+        "q2": {
+          "question": "Instagram Stories ni yuklab olsa bo'ladimi?",
+          "answer": "Ha, agar hisob ochiq bo'lsa, Instagram Stories ni yuklab olishingiz mumkin. Story havolasini nusxalab, SaveMedia ga joylashtiring va yo'qolishidan oldin saqlang."
+        },
+        "q3": {
+          "question": "Karusel postdan barcha rasmlar yuklanadi?",
+          "answer": "Ha, SaveMedia karusel postlarni avtomatik aniqlaydi va postdagi barcha rasm va videolarni alohida yuklab olish imkonini beradi."
+        },
+        "q4": {
+          "question": "Yuklab olish uchun Instagram ga kirishim kerakmi?",
+          "answer": "Yo'q, Instagram hisobingizga kirishingiz shart emas. SaveMedia hisobingiz ma'lumotlarisiz ishlaydi. Faqat havolani joylashtiring va yuklab oling."
+        }
+      }
+    },
+    "youtube": {
+      "title": "YouTube Video Yuklab Olish",
+      "subtitle": "YouTube videolarni MP4 formatda 4K sifatigacha yuklab oling yoki audioni MP3 sifatida saqlang. Bepul va cheksiz.",
+      "features": {
+        "f1": "YouTube videolarni 360p dan 4K gacha yuklab olish",
+        "f2": "YouTube videolardan audioni MP3 formatda ajratib olish",
+        "f3": "YouTube Shorts yuklab olish qo'llab-quvvatlanadi",
+        "f4": "Video uzunligi yoki fayl hajmi bo'yicha cheklov yo'q",
+        "f5": "YouTube pleylistlardan videolarni birma-bir yuklab olish",
+        "f6": "Bir nechta sifat va format variantlaridan tanlash"
+      },
+      "faq": {
+        "q1": {
+          "question": "YouTube dan videoni qanday yuklab olaman?",
+          "answer": "YouTube video URL ni brauzer yoki YouTube ilovasidan nusxalang, yuqoridagi maydonchaga joylashtiring va \"Yuklab olish\" tugmasini bosing. Keyin o'zingizga qulay sifat va formatni tanlang."
+        },
+        "q2": {
+          "question": "YouTube videoni MP3 sifatida yuklab olsa bo'ladimi?",
+          "answer": "Ha, SaveMedia har qanday YouTube videodan audio trekni ajratib, MP3 fayl sifatida yuklab olish imkonini beradi. Video havolasini joylashtiring va audio formatni tanlang."
+        },
+        "q3": {
+          "question": "Video uzunligi yoki fayl hajmi bo'yicha cheklov bormi?",
+          "answer": "Yo'q, video uzunligi yoki fayl hajmi bo'yicha hech qanday cheklov yo'q. Har qanday uzunlikdagi to'liq videolar, ma'ruzalar va translatsiyalarni yuklab olishingiz mumkin."
+        },
+        "q4": {
+          "question": "YouTube Shorts ni yuklab olsa bo'ladimi?",
+          "answer": "Ha, YouTube Shorts to'liq qo'llab-quvvatlanadi. Shorts havolasini nusxalab, SaveMedia ga joylashtiring va o'zingiz xohlagan sifatda yuklab oling."
+        }
+      }
+    },
+    "tiktok": {
+      "title": "TikTok Video Yuklab Olish",
+      "subtitle": "TikTok videolarni watermark siz HD sifatda yuklab oling. TikTok tovush va musiqalarni MP3 sifatida saqlang.",
+      "features": {
+        "f1": "TikTok videolarni watermark siz yuklab olish",
+        "f2": "TikTok videolarni Full HD sifatda saqlash",
+        "f3": "TikTok audio va tovushlarni MP3 formatda ajratib olish",
+        "f4": "TikTok slayd-shou yuklab olish qo'llab-quvvatlanadi",
+        "f5": "tiktok.com va vm.tiktok.com havolalari bilan ishlaydi"
+      },
+      "faq": {
+        "q1": {
+          "question": "TikTok videoni watermark siz qanday yuklab olaman?",
+          "answer": "TikTok ilovasida \"Ulashish\" tugmasi orqali video havolasini nusxalang, yuqoridagi maydonga joylashtiring va \"Yuklab olish\" tugmasini bosing. SaveMedia TikTok watermarkni avtomatik olib tashlaydi."
+        },
+        "q2": {
+          "question": "TikTok tovushlarni MP3 sifatida yuklab olsa bo'ladimi?",
+          "answer": "Ha, har qanday TikTok videodan audioni ajratib, MP3 fayl sifatida saqlashingiz mumkin. Bu trend tovushlar va musiqa kliplarini saqlash uchun qulay."
+        },
+        "q3": {
+          "question": "TikTok slayd-shoulari bilan ishlaydi?",
+          "answer": "Ha, SaveMedia TikTok foto slayd-shoularni qo'llab-quvvatlaydi. Slayd-shou postidagi barcha rasmlarni audio trek bilan birga yuklab olishingiz mumkin."
+        },
+        "q4": {
+          "question": "Nima uchun TikTok havolam ishlamayapti?",
+          "answer": "TikTok dan to'g'ri ulashish havolasini nusxalayotganingizga ishonch hosil qiling. tiktok.com va qisqartirilgan vm.tiktok.com havolalari qo'llab-quvvatlanadi. Agar video shaxsiy bo'lsa, uni yuklab bo'lmaydi."
+        }
+      }
+    },
+    "twitter": {
+      "title": "Twitter / X Video Yuklab Olish",
+      "subtitle": "Twitter (X) dan video va GIF larni yuqori sifatda yuklab oling. Har qanday tvit mediani tez va bepul saqlang.",
+      "features": {
+        "f1": "Twitter/X videolarni HD sifatda yuklab olish",
+        "f2": "Tvitlardan animatsiyali GIF larni saqlash",
+        "f3": "Tvitlardan rasmlarni asl sifatda yuklab olish",
+        "f4": "Twitter Spaces audio yuklab olish qo'llab-quvvatlanadi",
+        "f5": "twitter.com va x.com havolalari bilan ishlaydi"
+      },
+      "faq": {
+        "q1": {
+          "question": "Twitter/X dan videoni qanday yuklab olaman?",
+          "answer": "Tvitdagi \"Ulashish\" tugmasini bosing, \"Havolani nusxalash\" ni tanlang, keyin SaveMedia maydoniga joylashtiring va \"Yuklab olish\" tugmasini bosing. O'zingizga qulay video sifatni tanlang."
+        },
+        "q2": {
+          "question": "Twitter dan GIF yuklab olsa bo'ladimi?",
+          "answer": "Ha, SaveMedia Twitter dan animatsiyali GIF larni yuklab olishni qo'llab-quvvatlaydi. GIF MP4 video fayl sifatida saqlanadi, bu esa yaxshiroq sifat va kichikroq hajmni ta'minlaydi."
+        },
+        "q3": {
+          "question": "twitter.com va x.com havolalari ishlaydimi?",
+          "answer": "Ha, SaveMedia eski twitter.com URL larni ham, yangi x.com URL larni ham qo'llab-quvvatlaydi. Ikkala format ham to'g'ri ishlaydi."
+        },
+        "q4": {
+          "question": "Yopiq Twitter hisoblardan video yuklab olsa bo'ladimi?",
+          "answer": "Yo'q, SaveMedia faqat ochiq tvitlardan media yuklab olishi mumkin. Himoyalangan/yopiq hisoblardan video va rasmlar yuklab bo'lmaydi."
+        }
+      }
+    },
+    "pinterest": {
+      "title": "Pinterest Video va Rasm Yuklab Olish",
+      "subtitle": "Pinterest pinlar, rasmlar va videolarni yuqori sifatda yuklab oling. Sevimli pinlaringizni to'g'ridan-to'g'ri qurilmangizga saqlang.",
+      "features": {
+        "f1": "Pinterest rasmlarni to'liq sifatda yuklab olish",
+        "f2": "Pinterest video pinlarni HD sifatda saqlash",
+        "f3": "Pinlarni Pinterest watermarklarsiz yuklab olish",
+        "f4": "Pinterest Story pinlar qo'llab-quvvatlanadi",
+        "f5": "Pin havolalari va doska havolalari bilan ishlaydi"
+      },
+      "faq": {
+        "q1": {
+          "question": "Pinterest dan rasmlarni qanday yuklab olaman?",
+          "answer": "Saqlamoqchi bo'lgan pinga bosing, brauzer manzil satridan URL ni nusxalang, SaveMedia ga joylashtiring va \"Yuklab olish\" tugmasini bosing. Rasm asl sifatda saqlanadi."
+        },
+        "q2": {
+          "question": "Pinterest dan video yuklab olsa bo'ladimi?",
+          "answer": "Ha, SaveMedia Pinterest video pinlarni yuklab olishni qo'llab-quvvatlaydi. Pin URL ni joylashtiring va o'zingiz xohlagan video sifatni tanlang."
+        },
+        "q3": {
+          "question": "Pinterest rasmlari qanday sifatda yuklanadi?",
+          "answer": "SaveMedia Pinterest rasmlarini asl yuklangan sifatda — eng yuqori mavjud sifatda yuklab oladi. Yuklab olishda hech qanday siqish qo'llanilmaydi."
+        },
+        "q4": {
+          "question": "Yuklab olish uchun Pinterest hisobi kerakmi?",
+          "answer": "Yo'q, pinlarni yuklab olish uchun Pinterest hisobiga ehtiyoj yo'q. SaveMedia har qanday ochiq pin havolasi bilan ro'yxatdan o'tishsiz ishlaydi."
+        }
+      }
+    }
+  }
+}

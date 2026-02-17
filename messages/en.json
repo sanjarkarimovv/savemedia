@@ -1,0 +1,281 @@
+{
+  "metadata": {
+    "title": "SaveMedia — Download Videos from Social Media",
+    "description": "Download videos, photos and audio from Instagram, YouTube, TikTok, Twitter and Pinterest. Fast, free and safe."
+  },
+  "navbar": {
+    "home": "Home",
+    "instagram": "Instagram",
+    "youtube": "YouTube",
+    "tiktok": "TikTok",
+    "twitter": "Twitter",
+    "pinterest": "Pinterest",
+    "donate": "Donate",
+    "about": "About"
+  },
+  "hero": {
+    "title": "Download Videos from Social Media",
+    "subtitle": "Download for free from Instagram, YouTube, TikTok, Twitter and Pinterest",
+    "placeholder": "Paste your link here...",
+    "button": "Download",
+    "paste": "Paste"
+  },
+  "howItWorks": {
+    "title": "How does it work?",
+    "step1": {
+      "title": "Copy the link",
+      "description": "Copy the video or photo link from the social network"
+    },
+    "step2": {
+      "title": "Paste it",
+      "description": "Paste the link into the search field"
+    },
+    "step3": {
+      "title": "Download",
+      "description": "Choose the format you need and download"
+    }
+  },
+  "platforms": {
+    "title": "Supported Platforms",
+    "instagram": {
+      "title": "Instagram Downloader",
+      "description": "Download Reels, Stories, Posts and Carousels"
+    },
+    "youtube": {
+      "title": "YouTube Downloader",
+      "description": "Download video (360p-4K) and audio (MP3)"
+    },
+    "tiktok": {
+      "title": "TikTok Downloader",
+      "description": "Download videos without watermark"
+    },
+    "twitter": {
+      "title": "Twitter Downloader",
+      "description": "Download videos, GIFs and photos"
+    },
+    "pinterest": {
+      "title": "Pinterest Downloader",
+      "description": "Download photo and video pins"
+    }
+  },
+  "result": {
+    "title": "Result",
+    "download": "Download",
+    "downloading": "Downloading...",
+    "format": "Format",
+    "quality": "Quality",
+    "size": "Size",
+    "duration": "Duration",
+    "video": "Video",
+    "audio": "Audio",
+    "noResults": "No results found"
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "q1": {
+      "question": "Is SaveMedia free?",
+      "answer": "Yes, SaveMedia is completely free. You can optionally support us."
+    },
+    "q2": {
+      "question": "Which platforms are supported?",
+      "answer": "Instagram, YouTube, TikTok, Twitter/X and Pinterest are supported."
+    },
+    "q3": {
+      "question": "Is downloading safe?",
+      "answer": "Yes, we don't store any personal data. All downloads come directly from the source server."
+    },
+    "q4": {
+      "question": "Does it work on mobile?",
+      "answer": "Yes, SaveMedia works on all devices — phone, tablet and computer."
+    }
+  },
+  "errors": {
+    "invalidUrl": "Please enter a valid URL",
+    "unsupportedPlatform": "This platform is not supported",
+    "notFound": "This video doesn't exist or has been deleted",
+    "rateLimited": "Too many requests. Please wait and try again",
+    "serverError": "An error occurred. Please try again",
+    "networkError": "No internet connection"
+  },
+  "footer": {
+    "description": "Free video downloading service from social media",
+    "links": "Useful Links",
+    "legal": "Legal",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "about": "About Us",
+    "contact": "Contact",
+    "copyright": "© {year} SaveMedia. All rights reserved."
+  },
+  "donate": {
+    "title": "Support Us",
+    "subtitle": "SaveMedia is a free service. Help us cover server costs.",
+    "monthlyGoal": "Monthly Goal",
+    "serverCosts": "Server Costs",
+    "thankYou": "Thank You!",
+    "cta": "Buy us a coffee ☕",
+    "popup": {
+      "title": "Was SaveMedia helpful?",
+      "message": "If this tool saved your time, support us!",
+      "button": "Support",
+      "later": "Later"
+    }
+  },
+  "common": {
+    "loading": "Loading...",
+    "retry": "Retry",
+    "close": "Close",
+    "copy": "Copy",
+    "share": "Share",
+    "back": "Back"
+  },
+  "platformPages": {
+    "faqTitle": "Frequently Asked Questions",
+    "instagram": {
+      "title": "Instagram Video Downloader",
+      "subtitle": "Download Instagram Reels, Stories, Photos and Carousel posts in HD quality. Fast, free and no login required.",
+      "features": {
+        "f1": "Download Instagram Reels in HD quality",
+        "f2": "Save Instagram Stories before they disappear",
+        "f3": "Download photos and carousel posts with all images",
+        "f4": "No Instagram login or account required",
+        "f5": "Save IGTV videos in original resolution"
+      },
+      "faq": {
+        "q1": {
+          "question": "How do I download Instagram Reels?",
+          "answer": "Copy the link to the Instagram Reel by tapping the share button, then paste it into the input field above and click Download. Your Reel will be saved in HD quality."
+        },
+        "q2": {
+          "question": "Can I download Instagram Stories?",
+          "answer": "Yes, you can download Instagram Stories as long as the account is public. Simply copy the Story link and paste it into SaveMedia to save it before it disappears."
+        },
+        "q3": {
+          "question": "Does it download all photos from a carousel post?",
+          "answer": "Yes, SaveMedia detects carousel posts automatically and lets you download all images and videos from the post individually."
+        },
+        "q4": {
+          "question": "Do I need to log into Instagram to download?",
+          "answer": "No, you do not need to log into your Instagram account. SaveMedia works entirely without requiring your credentials. Just paste the link and download."
+        }
+      }
+    },
+    "youtube": {
+      "title": "YouTube Video Downloader",
+      "subtitle": "Download YouTube videos in MP4 format up to 4K resolution, or extract audio as MP3. Free and unlimited.",
+      "features": {
+        "f1": "Download YouTube videos from 360p to 4K resolution",
+        "f2": "Extract audio from YouTube videos as MP3",
+        "f3": "Support for YouTube Shorts downloads",
+        "f4": "No video length or file size limits",
+        "f5": "Download YouTube playlists one video at a time",
+        "f6": "Choose between multiple quality and format options"
+      },
+      "faq": {
+        "q1": {
+          "question": "How do I download a YouTube video?",
+          "answer": "Copy the YouTube video URL from your browser or the YouTube app, paste it into the download field above, and click Download. Then select your preferred quality and format."
+        },
+        "q2": {
+          "question": "Can I download YouTube videos as MP3?",
+          "answer": "Yes, SaveMedia can extract the audio track from any YouTube video and let you download it as an MP3 file. Simply paste the video link and select the audio format option."
+        },
+        "q3": {
+          "question": "Is there a limit on video length or file size?",
+          "answer": "No, there are no limits on video length or file size. You can download full-length videos, lectures, and streams of any duration."
+        },
+        "q4": {
+          "question": "Can I download YouTube Shorts?",
+          "answer": "Yes, YouTube Shorts are fully supported. Copy the Shorts link and paste it into SaveMedia to download the short video in your preferred quality."
+        }
+      }
+    },
+    "tiktok": {
+      "title": "TikTok Video Downloader",
+      "subtitle": "Download TikTok videos without watermark in HD quality. Save TikTok sounds and music as MP3.",
+      "features": {
+        "f1": "Download TikTok videos without watermark",
+        "f2": "Save TikTok videos in full HD quality",
+        "f3": "Extract TikTok audio and sounds as MP3",
+        "f4": "Support for TikTok slideshow downloads",
+        "f5": "Works with both tiktok.com and vm.tiktok.com links"
+      },
+      "faq": {
+        "q1": {
+          "question": "How do I download TikTok videos without watermark?",
+          "answer": "Copy the link to the TikTok video using the Share button in the app, paste it into the field above, and click Download. SaveMedia automatically removes the TikTok watermark."
+        },
+        "q2": {
+          "question": "Can I download TikTok sounds as MP3?",
+          "answer": "Yes, you can extract the audio from any TikTok video and save it as an MP3 file. This is great for saving trending sounds and music clips."
+        },
+        "q3": {
+          "question": "Does it work with TikTok slideshows?",
+          "answer": "Yes, SaveMedia supports TikTok photo slideshows. You can download all images from a slideshow post along with the audio track."
+        },
+        "q4": {
+          "question": "Why does my TikTok link not work?",
+          "answer": "Make sure you are copying the correct share link from TikTok. Both tiktok.com and shortened vm.tiktok.com links are supported. If the video is private, it cannot be downloaded."
+        }
+      }
+    },
+    "twitter": {
+      "title": "Twitter / X Video Downloader",
+      "subtitle": "Download videos and GIFs from Twitter (X) in high quality. Save any tweet media quickly and for free.",
+      "features": {
+        "f1": "Download Twitter/X videos in HD quality",
+        "f2": "Save animated GIFs from tweets",
+        "f3": "Download images from tweets in original resolution",
+        "f4": "Support for Twitter Spaces audio downloads",
+        "f5": "Works with both twitter.com and x.com links"
+      },
+      "faq": {
+        "q1": {
+          "question": "How do I download a video from Twitter/X?",
+          "answer": "Click the Share button on the tweet, select Copy Link, then paste it into the SaveMedia input field above and click Download. Choose your preferred video quality."
+        },
+        "q2": {
+          "question": "Can I download GIFs from Twitter?",
+          "answer": "Yes, SaveMedia supports downloading animated GIFs from Twitter. The GIF will be saved as an MP4 video file, which provides better quality and smaller file size."
+        },
+        "q3": {
+          "question": "Do both twitter.com and x.com links work?",
+          "answer": "Yes, SaveMedia supports both the old twitter.com URLs and the new x.com URLs. Either link format will work correctly."
+        },
+        "q4": {
+          "question": "Can I download videos from private Twitter accounts?",
+          "answer": "No, SaveMedia can only download media from public tweets. Videos and images from protected/private accounts are not accessible."
+        }
+      }
+    },
+    "pinterest": {
+      "title": "Pinterest Video & Image Downloader",
+      "subtitle": "Download Pinterest pins, images, and videos in high resolution. Save your favorite pins directly to your device.",
+      "features": {
+        "f1": "Download Pinterest images in full resolution",
+        "f2": "Save Pinterest video pins in HD quality",
+        "f3": "Download pins without Pinterest watermarks",
+        "f4": "Support for Pinterest Story pins",
+        "f5": "Works with both pin links and board links"
+      },
+      "faq": {
+        "q1": {
+          "question": "How do I download images from Pinterest?",
+          "answer": "Click on the pin you want to save, copy the URL from your browser address bar, paste it into SaveMedia, and click Download. The image will be saved in its original full resolution."
+        },
+        "q2": {
+          "question": "Can I download Pinterest videos?",
+          "answer": "Yes, SaveMedia supports downloading video pins from Pinterest. Just paste the pin URL and select the video quality you prefer."
+        },
+        "q3": {
+          "question": "What quality are downloaded Pinterest images?",
+          "answer": "SaveMedia downloads Pinterest images in their original uploaded resolution, which is the highest quality available. No compression is applied during download."
+        },
+        "q4": {
+          "question": "Do I need a Pinterest account to download?",
+          "answer": "No, you do not need a Pinterest account to download pins. SaveMedia works with any public pin URL without requiring login."
+        }
+      }
+    }
+  }
+}
